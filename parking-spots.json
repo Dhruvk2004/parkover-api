@@ -1,0 +1,286 @@
+{
+  "parkingSpots": [
+    {
+      "id": "spot_001",
+      "name": "Phoenix Mall Parking",
+      "address": "Phoenix Marketcity, Whitefield Road, Bangalore",
+      "latitude": 12.9969,
+      "longitude": 77.6960,
+      "pricePerHourTwoWheeler": 10,
+      "pricePerHourFourWheeler": 30,
+      "pricePerHourHeavy": 50,
+      "pricePerDayTwoWheeler": 50,
+      "pricePerDayFourWheeler": 150,
+      "pricePerDayHeavy": 300,
+      "totalSpotsTwoWheeler": 100,
+      "totalSpotsFourWheeler": 200,
+      "totalSpotsHeavy": 20,
+      "floors": [
+        { "floorNumber": -1, "name": "Basement 1", "totalSpots": 80, "priceMultiplier": 1.0 },
+        { "floorNumber": -2, "name": "Basement 2", "totalSpots": 80, "priceMultiplier": 1.0 },
+        { "floorNumber": 0, "name": "Ground Floor", "totalSpots": 60, "priceMultiplier": 1.2 },
+        { "floorNumber": 1, "name": "Floor 1", "totalSpots": 50, "priceMultiplier": 1.1 },
+        { "floorNumber": 2, "name": "Floor 2", "totalSpots": 50, "priceMultiplier": 1.0 }
+      ],
+      "amenities": ["CCTV", "Covered", "EV Charging", "Washroom", "24/7 Security", "Wheelchair Access", "Car Wash"],
+      "images": [
+        "https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=800",
+        "https://images.unsplash.com/photo-1573348722427-f1d6819fdf98?w=800"
+      ],
+      "rating": 4.5,
+      "reviewCount": 234,
+      "operatingHours": {
+        "is24Hours": false,
+        "openTime": "06:00",
+        "closeTime": "23:00",
+        "closedDays": []
+      },
+      "isActive": true
+    },
+    {
+      "id": "spot_002",
+      "name": "MG Road Metro Parking",
+      "address": "MG Road Metro Station, MG Road, Bangalore",
+      "latitude": 12.9756,
+      "longitude": 77.6066,
+      "pricePerHourTwoWheeler": 5,
+      "pricePerHourFourWheeler": 20,
+      "pricePerHourHeavy": 40,
+      "pricePerDayTwoWheeler": 30,
+      "pricePerDayFourWheeler": 100,
+      "pricePerDayHeavy": 200,
+      "totalSpotsTwoWheeler": 150,
+      "totalSpotsFourWheeler": 100,
+      "totalSpotsHeavy": 10,
+      "floors": [
+        { "floorNumber": -1, "name": "Basement", "totalSpots": 130, "priceMultiplier": 1.0 },
+        { "floorNumber": 0, "name": "Ground Floor", "totalSpots": 130, "priceMultiplier": 1.1 }
+      ],
+      "amenities": ["CCTV", "Covered", "24/7 Security", "Wheelchair Access"],
+      "images": [
+        "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=800",
+        "https://images.unsplash.com/photo-1470224114660-3f6686c562eb?w=800"
+      ],
+      "rating": 4.2,
+      "reviewCount": 567,
+      "operatingHours": {
+        "is24Hours": true,
+        "openTime": "00:00",
+        "closeTime": "23:59",
+        "closedDays": []
+      },
+      "isActive": true
+    },
+    {
+      "id": "spot_003",
+      "name": "Indiranagar Club Parking",
+      "address": "100 Feet Road, Indiranagar, Bangalore",
+      "latitude": 12.9784,
+      "longitude": 77.6408,
+      "pricePerHourTwoWheeler": 15,
+      "pricePerHourFourWheeler": 40,
+      "pricePerHourHeavy": 60,
+      "pricePerDayTwoWheeler": 80,
+      "pricePerDayFourWheeler": 200,
+      "pricePerDayHeavy": 400,
+      "totalSpotsTwoWheeler": 50,
+      "totalSpotsFourWheeler": 80,
+      "totalSpotsHeavy": 5,
+      "floors": [
+        { "floorNumber": 0, "name": "Ground Floor", "totalSpots": 70, "priceMultiplier": 1.0 },
+        { "floorNumber": 1, "name": "Floor 1", "totalSpots": 65, "priceMultiplier": 1.0 }
+      ],
+      "amenities": ["CCTV", "Covered", "Washroom", "24/7 Security", "Valet Parking"],
+      "images": [
+        "https://images.unsplash.com/photo-1545179605-1296651e9d43?w=800"
+      ],
+      "rating": 4.7,
+      "reviewCount": 189,
+      "operatingHours": {
+        "is24Hours": false,
+        "openTime": "08:00",
+        "closeTime": "22:00",
+        "closedDays": []
+      },
+      "isActive": true
+    },
+    {
+      "id": "spot_004",
+      "name": "Koramangala BDA Complex",
+      "address": "BDA Complex, 80 Feet Road, Koramangala, Bangalore",
+      "latitude": 12.9352,
+      "longitude": 77.6245,
+      "pricePerHourTwoWheeler": 5,
+      "pricePerHourFourWheeler": 15,
+      "pricePerHourHeavy": 30,
+      "pricePerDayTwoWheeler": 25,
+      "pricePerDayFourWheeler": 80,
+      "pricePerDayHeavy": 150,
+      "totalSpotsTwoWheeler": 200,
+      "totalSpotsFourWheeler": 150,
+      "totalSpotsHeavy": 30,
+      "floors": [
+        { "floorNumber": 0, "name": "Open Parking", "totalSpots": 380, "priceMultiplier": 1.0 }
+      ],
+      "amenities": ["CCTV", "24/7 Security"],
+      "images": [
+        "https://images.unsplash.com/photo-1621929747188-0b4dc28498d2?w=800"
+      ],
+      "rating": 3.8,
+      "reviewCount": 423,
+      "operatingHours": {
+        "is24Hours": true,
+        "openTime": "00:00",
+        "closeTime": "23:59",
+        "closedDays": []
+      },
+      "isActive": true
+    },
+    {
+      "id": "spot_005",
+      "name": "UB City Premium Parking",
+      "address": "UB City Mall, Vittal Mallya Road, Bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "pricePerHourTwoWheeler": 20,
+      "pricePerHourFourWheeler": 60,
+      "pricePerHourHeavy": 100,
+      "pricePerDayTwoWheeler": 100,
+      "pricePerDayFourWheeler": 350,
+      "pricePerDayHeavy": 600,
+      "totalSpotsTwoWheeler": 30,
+      "totalSpotsFourWheeler": 120,
+      "totalSpotsHeavy": 10,
+      "floors": [
+        { "floorNumber": -1, "name": "Basement 1", "totalSpots": 50, "priceMultiplier": 1.0 },
+        { "floorNumber": -2, "name": "Basement 2", "totalSpots": 50, "priceMultiplier": 1.0 },
+        { "floorNumber": -3, "name": "Basement 3", "totalSpots": 60, "priceMultiplier": 0.9 }
+      ],
+      "amenities": ["CCTV", "Covered", "EV Charging", "Washroom", "24/7 Security", "Wheelchair Access", "Valet Parking", "Car Wash"],
+      "images": [
+        "https://images.unsplash.com/photo-1567449303078-57ad995bd329?w=800",
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800"
+      ],
+      "rating": 4.9,
+      "reviewCount": 156,
+      "operatingHours": {
+        "is24Hours": false,
+        "openTime": "07:00",
+        "closeTime": "23:00",
+        "closedDays": []
+      },
+      "isActive": true
+    },
+    {
+      "id": "spot_006",
+      "name": "Electronic City IT Park",
+      "address": "Phase 1, Electronic City, Bangalore",
+      "latitude": 12.8456,
+      "longitude": 77.6603,
+      "pricePerHourTwoWheeler": 5,
+      "pricePerHourFourWheeler": 15,
+      "pricePerHourHeavy": 25,
+      "pricePerDayTwoWheeler": 20,
+      "pricePerDayFourWheeler": 60,
+      "pricePerDayHeavy": 120,
+      "totalSpotsTwoWheeler": 300,
+      "totalSpotsFourWheeler": 400,
+      "totalSpotsHeavy": 50,
+      "floors": [
+        { "floorNumber": 0, "name": "Ground Floor", "totalSpots": 250, "priceMultiplier": 1.0 },
+        { "floorNumber": 1, "name": "Floor 1", "totalSpots": 250, "priceMultiplier": 1.0 },
+        { "floorNumber": 2, "name": "Floor 2", "totalSpots": 250, "priceMultiplier": 0.9 }
+      ],
+      "amenities": ["CCTV", "Covered", "EV Charging", "Washroom", "24/7 Security"],
+      "images": [
+        "https://images.unsplash.com/photo-1604063165585-e79e9f3c6e1a?w=800"
+      ],
+      "rating": 4.1,
+      "reviewCount": 892,
+      "operatingHours": {
+        "is24Hours": true,
+        "openTime": "00:00",
+        "closeTime": "23:59",
+        "closedDays": []
+      },
+      "isActive": true
+    },
+    {
+      "id": "spot_007",
+      "name": "Jayanagar 4th Block",
+      "address": "4th Block, Jayanagar, Bangalore",
+      "latitude": 12.9259,
+      "longitude": 77.5838,
+      "pricePerHourTwoWheeler": 10,
+      "pricePerHourFourWheeler": 25,
+      "pricePerHourHeavy": 45,
+      "pricePerDayTwoWheeler": 40,
+      "pricePerDayFourWheeler": 120,
+      "pricePerDayHeavy": 220,
+      "totalSpotsTwoWheeler": 80,
+      "totalSpotsFourWheeler": 60,
+      "totalSpotsHeavy": 15,
+      "floors": [
+        { "floorNumber": -1, "name": "Basement", "totalSpots": 80, "priceMultiplier": 1.0 },
+        { "floorNumber": 0, "name": "Ground Floor", "totalSpots": 75, "priceMultiplier": 1.1 }
+      ],
+      "amenities": ["CCTV", "Covered", "Washroom", "24/7 Security"],
+      "images": [
+        "https://images.unsplash.com/photo-1486006920555-c77dcf18193c?w=800"
+      ],
+      "rating": 4.3,
+      "reviewCount": 312,
+      "operatingHours": {
+        "is24Hours": false,
+        "openTime": "06:00",
+        "closeTime": "22:00",
+        "closedDays": [0]
+      },
+      "isActive": true
+    },
+    {
+      "id": "spot_008",
+      "name": "Mantri Square Mall",
+      "address": "Mantri Square, Sampige Road, Malleshwaram, Bangalore",
+      "latitude": 12.9914,
+      "longitude": 77.5700,
+      "pricePerHourTwoWheeler": 10,
+      "pricePerHourFourWheeler": 30,
+      "pricePerHourHeavy": 50,
+      "pricePerDayTwoWheeler": 50,
+      "pricePerDayFourWheeler": 150,
+      "pricePerDayHeavy": 280,
+      "totalSpotsTwoWheeler": 120,
+      "totalSpotsFourWheeler": 180,
+      "totalSpotsHeavy": 25,
+      "floors": [
+        { "floorNumber": -1, "name": "Basement 1", "totalSpots": 100, "priceMultiplier": 1.0 },
+        { "floorNumber": -2, "name": "Basement 2", "totalSpots": 100, "priceMultiplier": 1.0 },
+        { "floorNumber": 0, "name": "Ground Floor", "totalSpots": 125, "priceMultiplier": 1.15 }
+      ],
+      "amenities": ["CCTV", "Covered", "EV Charging", "Washroom", "24/7 Security", "Wheelchair Access"],
+      "images": [
+        "https://images.unsplash.com/photo-1573348722427-f1d6819fdf98?w=800"
+      ],
+      "rating": 4.4,
+      "reviewCount": 445,
+      "operatingHours": {
+        "is24Hours": false,
+        "openTime": "07:00",
+        "closeTime": "23:00",
+        "closedDays": []
+      },
+      "isActive": true
+    }
+  ],
+  "amenitiesMaster": [
+    { "id": "cctv", "name": "CCTV", "icon": "📹" },
+    { "id": "covered", "name": "Covered", "icon": "🏠" },
+    { "id": "ev_charging", "name": "EV Charging", "icon": "⚡" },
+    { "id": "washroom", "name": "Washroom", "icon": "🚻" },
+    { "id": "security", "name": "24/7 Security", "icon": "👮" },
+    { "id": "wheelchair", "name": "Wheelchair Access", "icon": "♿" },
+    { "id": "valet", "name": "Valet Parking", "icon": "🎩" },
+    { "id": "car_wash", "name": "Car Wash", "icon": "🚿" }
+  ]
+}

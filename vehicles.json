@@ -1,0 +1,165 @@
+{
+  "vehicleTypes": [
+    {
+      "type": "TWO_WHEELER",
+      "displayName": "Two Wheeler",
+      "icon": "🏍️"
+    },
+    {
+      "type": "FOUR_WHEELER",
+      "displayName": "Four Wheeler",
+      "icon": "🚗"
+    },
+    {
+      "type": "HEAVY",
+      "displayName": "Heavy Vehicle",
+      "icon": "🚛"
+    }
+  ],
+  "brands": [
+    {
+      "id": "honda",
+      "name": "Honda",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Honda.svg/200px-Honda.svg.png",
+      "vehicleTypes": ["TWO_WHEELER", "FOUR_WHEELER"]
+    },
+    {
+      "id": "tvs",
+      "name": "TVS",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TVS_Motor_Company_Logo.svg/200px-TVS_Motor_Company_Logo.svg.png",
+      "vehicleTypes": ["TWO_WHEELER"]
+    },
+    {
+      "id": "royal_enfield",
+      "name": "Royal Enfield",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Royal_Enfield_logo.svg/200px-Royal_Enfield_logo.svg.png",
+      "vehicleTypes": ["TWO_WHEELER"]
+    },
+    {
+      "id": "maruti_suzuki",
+      "name": "Maruti Suzuki",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Maruti_Suzuki_India_Logo.svg/200px-Maruti_Suzuki_India_Logo.svg.png",
+      "vehicleTypes": ["FOUR_WHEELER"]
+    },
+    {
+      "id": "hyundai",
+      "name": "Hyundai",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Motor_Company_logo.svg/200px-Hyundai_Motor_Company_logo.svg.png",
+      "vehicleTypes": ["FOUR_WHEELER"]
+    },
+    {
+      "id": "tata",
+      "name": "Tata",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Tata_logo.svg/200px-Tata_logo.svg.png",
+      "vehicleTypes": ["FOUR_WHEELER", "HEAVY"]
+    },
+    {
+      "id": "mahindra",
+      "name": "Mahindra",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Mahindra_Rise_Logo.svg/200px-Mahindra_Rise_Logo.svg.png",
+      "vehicleTypes": ["FOUR_WHEELER", "HEAVY"]
+    },
+    {
+      "id": "bajaj",
+      "name": "Bajaj",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Bajaj_Auto_Logo.svg/200px-Bajaj_Auto_Logo.svg.png",
+      "vehicleTypes": ["TWO_WHEELER"]
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Hero_MotoCorp_Logo.svg/200px-Hero_MotoCorp_Logo.svg.png",
+      "vehicleTypes": ["TWO_WHEELER"]
+    },
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Toyota_carance_logo.svg/200px-Toyota_carlogo.svg.png",
+      "vehicleTypes": ["FOUR_WHEELER"]
+    }
+  ],
+  "presetVehicles": [
+    {
+      "id": "preset_1",
+      "type": "TWO_WHEELER",
+      "brand": "Honda",
+      "model": "Activa",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/45034/activa-6g-right-front-three-quarter.jpeg"
+    },
+    {
+      "id": "preset_2",
+      "type": "TWO_WHEELER",
+      "brand": "TVS",
+      "model": "Jupiter",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/47015/jupiter-right-front-three-quarter.jpeg"
+    },
+    {
+      "id": "preset_3",
+      "type": "TWO_WHEELER",
+      "brand": "Royal Enfield",
+      "model": "Classic 350",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/106815/classic-350-right-front-three-quarter-3.jpeg"
+    },
+    {
+      "id": "preset_4",
+      "type": "FOUR_WHEELER",
+      "brand": "Maruti Suzuki",
+      "model": "Swift",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/159099/swift-exterior-right-front-three-quarter.jpeg"
+    },
+    {
+      "id": "preset_5",
+      "type": "FOUR_WHEELER",
+      "brand": "Hyundai",
+      "model": "i20",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/150603/i20-exterior-right-front-three-quarter-2.jpeg"
+    },
+    {
+      "id": "preset_6",
+      "type": "FOUR_WHEELER",
+      "brand": "Tata",
+      "model": "Nexon",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/141867/nexon-exterior-right-front-three-quarter-71.jpeg"
+    },
+    {
+      "id": "preset_7",
+      "type": "FOUR_WHEELER",
+      "brand": "Honda",
+      "model": "City",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/134287/city-exterior-right-front-three-quarter-77.jpeg"
+    },
+    {
+      "id": "preset_8",
+      "type": "FOUR_WHEELER",
+      "brand": "Mahindra",
+      "model": "XUV700",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/42355/xuv700-exterior-right-front-three-quarter.jpeg"
+    },
+    {
+      "id": "preset_9",
+      "type": "TWO_WHEELER",
+      "brand": "Bajaj",
+      "model": "Pulsar 150",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/1/versions/bajaj-pulsar-150-twin-disc1702358498900.jpg"
+    },
+    {
+      "id": "preset_10",
+      "type": "TWO_WHEELER",
+      "brand": "Hero",
+      "model": "Splendor Plus",
+      "imageUrl": "https://imgd.aeplcdn.com/1056x594/n/cw/ec/45027/splendor-plus-right-front-three-quarter.jpeg"
+    }
+  ],
+  "colors": [
+    { "name": "White", "hex": "#FFFFFF" },
+    { "name": "Black", "hex": "#000000" },
+    { "name": "Silver", "hex": "#C0C0C0" },
+    { "name": "Grey", "hex": "#808080" },
+    { "name": "Red", "hex": "#FF0000" },
+    { "name": "Blue", "hex": "#0000FF" },
+    { "name": "Green", "hex": "#008000" },
+    { "name": "Yellow", "hex": "#FFFF00" },
+    { "name": "Orange", "hex": "#FFA500" },
+    { "name": "Brown", "hex": "#8B4513" }
+  ]
+}
